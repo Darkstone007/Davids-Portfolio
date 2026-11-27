@@ -3,19 +3,20 @@
 // Wait for DOM to load before executing
 document.addEventListener('DOMContentLoaded', () => {
   // Theme toggle functionality for dark/light mode
+  // Light is the default, dark mode is the option
   const themeToggle = document.getElementById('theme-toggle');
   if (themeToggle) {
     // Remember the last choice between pages
-    if (localStorage.getItem('theme') === 'light') {
-      document.body.classList.add('light-mode');
+    if (localStorage.getItem('theme') === 'dark') {
+      document.body.classList.add('dark-mode');
     }
-    themeToggle.textContent = document.body.classList.contains('light-mode') ? 'Dark' : 'Light';
+    themeToggle.textContent = document.body.classList.contains('dark-mode') ? 'Light' : 'Dark';
 
     themeToggle.addEventListener('click', () => {
-      document.body.classList.toggle('light-mode');
-      const isLight = document.body.classList.contains('light-mode');
-      themeToggle.textContent = isLight ? 'Dark' : 'Light';
-      localStorage.setItem('theme', isLight ? 'light' : 'dark');
+      document.body.classList.toggle('dark-mode');
+      const isDark = document.body.classList.contains('dark-mode');
+      themeToggle.textContent = isDark ? 'Light' : 'Dark';
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
     });
   }
 
@@ -190,11 +191,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const statusClass = project.status.toLowerCase().replace(/ /g, '-');
     card.innerHTML = `
       ${project.image ? `<img src="${project.image}" alt="${project.title}">` : '<div class="image-slot">Image will be added later</div>'}
-      <h3>${project.title}</h3>
-      <p>${project.description}</p>
-      <div class="card-meta">
-        <span class="status ${statusClass}">${project.status}</span>
-        <span>${project.category}</span>
+      <div class="card-body">
+        <h3>${project.title}</h3>
+        <p>${project.description}</p>
+        <div class="card-meta">
+          <span class="status ${statusClass}">${project.status}</span>
+          <span>${project.category}</span>
+        </div>
       </div>
     `;
     return card;
