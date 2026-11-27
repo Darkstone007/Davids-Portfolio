@@ -1,0 +1,380 @@
+/*
+  COLORS AND LAYOUT FOR THE PORTFOLIO
+  ===================================
+  Same palette as the journal: matte black, dull royal purple, quiet gold.
+  No gloss, no glow, no glass.
+  Light mode swaps to white with green, from my Activity #4 worksheet.
+
+  Change the values below if you want a different mood.
+*/
+
+:root {
+  --ink: #0c0b0e;          /* page background, near-black not pure #000 */
+  --panel: #141218;        /* cards and image wells */
+  --line: #2a2433;         /* hairline borders */
+  --paper: #e6e1ea;        /* main text */
+  --quiet: #8d8496;        /* secondary text */
+  --royal: #5a3f72;        /* dull royal purple */
+  --royal-deep: #3a2948;   /* darker purple for edges */
+  --gold: #a8946c;         /* quiet gold, used sparingly */
+  --green: #6f8a6a;        /* muted green, used for "in progress" */
+  --hover: #d4c4e2;        /* light purple for hovered titles */
+
+  --font-ui: "Poppins", Arial, sans-serif;
+  --font-body: "Source Serif 4", "Times New Roman", serif;
+  --max: 960px;            /* wide pages (projects) */
+  --read: 680px;           /* reading column (about, capstone) */
+}
+
+/* Light mode, toggled by the button in the header */
+body.light-mode {
+  --ink: #f4f2ee;
+  --panel: #ebe7e0;
+  --line: #d6d0c6;
+  --paper: #141218;
+  --quiet: #5f5868;
+  --royal: #5a3f72;
+  --royal-deep: #e2d9ea;
+  --gold: #7d6a45;
+  --green: #3f5e3b;
+  --hover: #5a3f72;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-ui);
+  min-height: 100%;
+}
+
+body {
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--paper); text-underline-offset: 3px; }
+a:hover { color: var(--hover); }
+
+button { cursor: pointer; }
+
+/* ----- header: tree sits top-left, same as the journal ----- */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+  background: var(--ink);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.brand-mark {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--royal-deep);
+  flex-shrink: 0;
+  background: #0a090c;
+}
+.brand-mark.small { width: 28px; height: 28px; }
+
+.brand-text { display: flex; flex-direction: column; min-width: 0; }
+.brand-name { font-weight: 500; letter-spacing: 0.04em; }
+.brand-role { font-size: 12px; color: var(--quiet); }
+
+.nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+.nav a {
+  color: var(--quiet);
+  text-decoration: none;
+  padding: 10px 8px;
+  font-size: 14px;
+}
+.nav a:hover,
+.nav a[aria-current="page"] { color: var(--paper); }
+
+/* Dark/light toggle, a plain text button not an emoji */
+#theme-toggle {
+  appearance: none;
+  background: transparent;
+  color: var(--quiet);
+  border: 1px solid var(--line);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 8px 10px;
+  margin-left: 8px;
+}
+#theme-toggle:hover { color: var(--paper); border-color: var(--royal); }
+
+/* ----- page body: centered column, text stays left-aligned for reading ----- */
+.wrap {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 48px 20px 80px;
+}
+.wrap.reading { max-width: var(--read); }
+
+.section { margin-bottom: 56px; }
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-weight: 500;
+  font-size: 40px;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--quiet);
+  font-weight: 500;
+  margin: 0 0 16px;
+}
+
+.lede {
+  margin-top: 16px;
+  max-width: 36rem;
+  color: var(--quiet);
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.body-text {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.7;
+}
+.body-text p { margin-bottom: 1em; }
+
+.quiet { color: var(--quiet); }
+
+/* ----- buttons ----- */
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--paper);
+  font-family: var(--font-ui);
+  font-size: 14px;
+  text-decoration: none;
+}
+.btn:hover { border-color: var(--royal); color: var(--paper); }
+.btn-primary { background: var(--royal-deep); border-color: var(--royal); }
+.btn-primary:hover { background: var(--royal); color: #f4f2ee; }
+
+/* ----- the three words, on the home page ----- */
+.words {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line);
+}
+.word { padding: 20px 20px 4px 0; }
+.word + .word { padding-left: 20px; border-left: 1px solid var(--line); }
+.word strong { display: block; font-weight: 500; margin-bottom: 4px; }
+.word span { color: var(--quiet); font-size: 14px; }
+
+/* ----- profile links (NYUADIM, Instagram) ----- */
+.link-list a {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+}
+.link-list a:last-child { border-bottom: 1px solid var(--line); }
+.link-list a span { color: var(--quiet); font-size: 14px; }
+.link-list a:hover span { color: var(--hover); }
+
+/* ----- project filters ----- */
+.project-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 28px; }
+.filter-btn {
+  appearance: none;
+  background: transparent;
+  color: var(--quiet);
+  border: 1px solid var(--line);
+  padding: 8px 14px;
+  min-height: 40px;
+  font-family: var(--font-ui);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+.filter-btn:hover { color: var(--paper); border-color: var(--royal-deep); }
+.filter-btn.active { color: var(--paper); border-color: var(--royal); background: var(--royal-deep); }
+
+/* ----- project cards ----- */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 28px 20px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  color: inherit;
+  text-decoration: none;
+}
+.project-card:hover h3 { color: var(--hover); }
+
+.project-card h3 {
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  margin: 14px 0 6px;
+}
+.project-card p {
+  font-family: var(--font-body);
+  color: var(--quiet);
+  font-size: 16px;
+}
+
+.card-meta {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--quiet);
+}
+
+/* Status tag: prototype / in progress / completed / failed */
+.status { color: var(--royal); }
+.status.prototype { color: var(--gold); }
+.status.in-progress { color: var(--green); }
+.status.failed { color: #a07c7c; }
+body:not(.light-mode) .status.completed { color: #9a82ae; }
+
+/* ----- empty image well, waiting for a photo ----- */
+.image-slot {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  border: 1px dashed var(--royal-deep);
+  background: var(--panel);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--quiet);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+body.light-mode .image-slot { border-color: var(--line); }
+.image-slot.wide { aspect-ratio: 16 / 9; }
+
+/* ----- media page ----- */
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  margin-bottom: 48px;
+}
+.media-card h3 { font-size: 15px; font-weight: 500; margin-top: 10px; }
+.media-card iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+
+/* ----- capstone page ----- */
+.question {
+  border-left: 2px solid var(--royal);
+  padding: 4px 0 4px 20px;
+  margin: 28px 0;
+  font-family: var(--font-body);
+  font-size: 20px;
+  line-height: 1.55;
+}
+
+/* ----- contact / skills lists ----- */
+.detail-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 16px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+.detail-row .label {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  padding-top: 3px;
+}
+
+/* ----- footer ----- */
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 24px 20px 40px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--quiet);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
+
+/* Scroll fade-in, added by script.js */
+.fade { opacity: 0; transform: translateY(12px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.fade.visible { opacity: 1; transform: none; }
+
+@media (max-width: 700px) {
+  h1 { font-size: 30px; }
+  .brand-role { display: none; }
+  .words { grid-template-columns: 1fr; }
+  .word + .word { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
+  .detail-row { grid-template-columns: 1fr; gap: 4px; }
+  .site-header { flex-wrap: wrap; padding: 12px 16px; gap: 8px; }
+  .nav { width: 100%; justify-content: flex-start; gap: 0; }
+  .nav a { padding: 6px 8px 6px 0; margin-right: 6px; font-size: 13px; }
+  #theme-toggle { margin-left: auto; padding: 6px 8px; }
+  .wrap { padding: 32px 16px 64px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+  .fade { opacity: 1; transform: none; }
+}
+
+/* Real images, once added, fill the same spot as the empty well */
+.project-card img,
+.media-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
