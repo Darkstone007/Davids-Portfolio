@@ -1,6 +1,6 @@
 # David's Portfolio
 
-Portfolio of David Ziklag Foster. Built from my original [Portfolio](https://github.com/Darkstone007/Portfolio) and styled after my [Journal](https://github.com/Darkstone007/Journal): royal purple, gold and black on a warm white page, with a purple hero band and a dark mode behind the toggle. Green marks anything in progress.
+Portfolio of David Ziklag Foster. Built from my original [Portfolio](https://github.com/Darkstone007/Portfolio) and styled after my [Journal](https://github.com/Darkstone007/Journal): purple first, with gold accents, near-black purple for the header and footer, and white only as a highlight. Dark mode is the same palette, just darker.
 
 ## Pages
 
