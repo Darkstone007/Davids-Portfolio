@@ -17,8 +17,8 @@ Portfolio of David Ziklag Foster. Built from my original [Portfolio](https://git
 
 ## Adding a project or image
 
-Projects live in the `projects` list in `script.js`. Every card shows an empty image spot that says "Image will be added later". To add an image, put it in `Media/` and add `image: 'Media/your-file.jpg'` to that project. Photos on the media page work the same way with `src`.
+Projects are in the `projects` list in `script.js`. Every card shows an empty image spot that says "Image will be added later".
 
 ## Live site
 
-Turn it on once: **Settings → Pages → Deploy from a branch → `main` / root → Save**. It will be at https://darkstone007.github.io/Davids-Portfolio/
+It will be at https://darkstone007.github.io/Davids-Portfolio/
