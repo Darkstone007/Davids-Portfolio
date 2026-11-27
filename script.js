@@ -102,8 +102,8 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     // Technical project: Unity-based 2D platformer
     {
-      title: 'Intro to Computer Science Game',
-      description: 'A 2D platformer built with Unity and C# for an NYUAD course.',
+      title: '2D Platformer',
+      description: 'A 2D platformer game built in Unity with C# for an NYUAD course.',
       link: 'https://github.com/Darkstone007/IntroToCsGame',
       category: 'technical',
       status: 'Completed'

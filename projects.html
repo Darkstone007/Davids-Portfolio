@@ -7,11 +7,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Projects by David Ziklag Foster in interactive media, engineering, and creative fields.">
   <meta name="author" content="David Ziklag Foster">
-  <meta name="theme-color" content="#17153B">
+  <meta name="theme-color" content="#1C1847">
   <title>Projects | David Ziklag Foster</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <!-- Google Fonts for Poppins (headings) and Source Serif 4 (body), same as the journal -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <!-- Google Fonts: Instrument Serif (big titles), Poppins (headings and UI), Source Serif 4 (reading text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
   <!-- Main styles for portfolio pages -->
   <link rel="stylesheet" href="main.css">
 </head>
@@ -22,7 +24,7 @@
       <img class="brand-mark" src="assets/mark.jpg" alt="DZF tree mark">
       <span class="brand-text">
         <span class="brand-name">David Ziklag Foster</span>
-        <span class="brand-role">Creative technologist · NYU Abu Dhabi</span>
+        <span class="brand-role">Interactive Media · NYU Abu Dhabi</span>
       </span>
     </a>
     <!-- Main navigation -->
@@ -40,10 +42,12 @@
   <!-- Main content area -->
   <main class="wrap">
     <!-- Projects section -->
-    <section class="section">
+    <section class="section page-head">
       <p class="eyebrow">Work</p>
-      <h1>Projects</h1>
-      <p class="lede">Finished work, prototypes and things still in progress. Each one is marked so you can see where it stands.</p>
+      <h1 class="display">Projects</h1>
+      <p class="lede">Finished projects, prototypes and some that are still in progress. Each one is tagged so you know what stage it is at.</p>
+    </section>
+    <section class="section">
       <!-- Filter buttons for project categories -->
       <div class="project-filters">
         <button class="filter-btn active" data-filter="all">All</button>
@@ -55,10 +59,18 @@
     </section>
   </main>
   <!-- Go to JavaScript to edit links -->
-  <!-- Footer with small tree mark -->
+  <!-- Footer: closing line and small tree mark -->
   <footer class="site-footer">
-    <img class="brand-mark small" src="assets/mark.jpg" alt="">
-    <p>DZF · <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a></p>
+    <div class="footer-inner">
+      <p class="footer-big">Have something in mind? <a href="contact.html">Get in touch</a></p>
+      <div class="footer-row">
+        <img class="brand-mark small" src="assets/mark.jpg" alt="">
+        <span>DZF</span>
+        <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a>
+        <a href="https://www.instagram.com/david_z_foster/" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://intro.nyuadim.com/author/dzf3361/" target="_blank" rel="noreferrer">NYUADIM</a>
+      </div>
+    </div>
   </footer>
   <!-- JavaScript for interactivity -->
   <script src="script.js"></script>

@@ -7,11 +7,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Meaning Atlas, David Ziklag Foster's Interactive Media capstone at NYU Abu Dhabi.">
   <meta name="author" content="David Ziklag Foster">
-  <meta name="theme-color" content="#17153B">
+  <meta name="theme-color" content="#1C1847">
   <title>Capstone | David Ziklag Foster</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <!-- Google Fonts for Poppins (headings) and Source Serif 4 (body), same as the journal -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <!-- Google Fonts: Instrument Serif (big titles), Poppins (headings and UI), Source Serif 4 (reading text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
   <!-- Main styles for portfolio pages -->
   <link rel="stylesheet" href="main.css">
 </head>
@@ -22,7 +24,7 @@
       <img class="brand-mark" src="assets/mark.jpg" alt="DZF tree mark">
       <span class="brand-text">
         <span class="brand-name">David Ziklag Foster</span>
-        <span class="brand-role">Creative technologist · NYU Abu Dhabi</span>
+        <span class="brand-role">Interactive Media · NYU Abu Dhabi</span>
       </span>
     </a>
     <!-- Main navigation -->
@@ -40,9 +42,9 @@
   <!-- Main content area, narrow column for reading -->
   <main class="wrap reading">
     <!-- Capstone introduction -->
-    <section class="section">
-      <p class="eyebrow">Capstone · In progress</p>
-      <h1>Meaning Atlas</h1>
+    <section class="section page-head">
+      <p class="eyebrow">Capstone · <span class="status in-progress">In progress</span></p>
+      <h1 class="display">Meaning <em>Atlas</em></h1>
       <p class="lede">A participatory archive of culturally specific expressions, made of a word web with connection layers and a survey people can add to.</p>
     </section>
 
@@ -61,15 +63,23 @@
         <p>This page is a placeholder for now. The full write-up, documentation and images will be added once the project is complete.</p>
       </div>
       <div class="actions">
-        <a href="https://darkstone007.github.io/meaning-atlas/" class="btn btn-primary" target="_blank" rel="noreferrer">Visit Meaning Atlas</a>
+        <a href="https://darkstone007.github.io/meaning-atlas/" class="btn btn-gold" target="_blank" rel="noreferrer">Visit Meaning Atlas</a>
         <a href="https://darkstone007.github.io/Journal/" class="btn" target="_blank" rel="noreferrer">Read the process journal</a>
       </div>
     </section>
   </main>
-  <!-- Footer with small tree mark -->
+  <!-- Footer: closing line and small tree mark -->
   <footer class="site-footer">
-    <img class="brand-mark small" src="assets/mark.jpg" alt="">
-    <p>DZF · <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a></p>
+    <div class="footer-inner">
+      <p class="footer-big">Have something in mind? <a href="contact.html">Get in touch</a></p>
+      <div class="footer-row">
+        <img class="brand-mark small" src="assets/mark.jpg" alt="">
+        <span>DZF</span>
+        <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a>
+        <a href="https://www.instagram.com/david_z_foster/" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://intro.nyuadim.com/author/dzf3361/" target="_blank" rel="noreferrer">NYUADIM</a>
+      </div>
+    </div>
   </footer>
   <!-- JavaScript for interactivity -->
   <script src="script.js"></script>

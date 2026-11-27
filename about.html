@@ -5,13 +5,15 @@
   <!-- Meta tags for SEO and responsiveness -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="About David Ziklag Foster, creative technologist at NYU Abu Dhabi.">
+  <meta name="description" content="About David Ziklag Foster, Interactive Media student at NYU Abu Dhabi.">
   <meta name="author" content="David Ziklag Foster">
-  <meta name="theme-color" content="#17153B">
+  <meta name="theme-color" content="#1C1847">
   <title>About | David Ziklag Foster</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <!-- Google Fonts for Poppins (headings) and Source Serif 4 (body), same as the journal -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <!-- Google Fonts: Instrument Serif (big titles), Poppins (headings and UI), Source Serif 4 (reading text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
   <!-- Main styles for portfolio pages -->
   <link rel="stylesheet" href="main.css">
 </head>
@@ -22,7 +24,7 @@
       <img class="brand-mark" src="assets/mark.jpg" alt="DZF tree mark">
       <span class="brand-text">
         <span class="brand-name">David Ziklag Foster</span>
-        <span class="brand-role">Creative technologist · NYU Abu Dhabi</span>
+        <span class="brand-role">Interactive Media · NYU Abu Dhabi</span>
       </span>
     </a>
     <!-- Main navigation -->
@@ -37,38 +39,58 @@
       <button id="theme-toggle" aria-label="Toggle dark mode">Dark</button>
     </nav>
   </header>
-  <!-- Main content area, narrow column for reading -->
-  <main class="wrap reading">
-    <!-- About section -->
-    <section class="section">
+  <!-- Main content area -->
+  <main class="wrap">
+    <!-- About introduction -->
+    <section class="section page-head">
       <p class="eyebrow">About</p>
-      <h1>About Me</h1>
-      <p class="lede">South African, raised in Abu Dhabi, studying Interactive Media and Computer Science at NYU Abu Dhabi.</p>
+      <h1 class="display">About <em>me</em></h1>
     </section>
 
-    <section class="section body-text">
-      <p>Hi, I’m David Ziklag Foster. I have always been curious about how things work and how to make them better, and that is what keeps pulling me between technical work and creative work. Most of what I make sits somewhere in the middle, where the code or the circuit has to work but the experience still has to feel right.</p>
-      <p>At ADNOC High School I finished with a 3.847 GPA, and taking AP Computer Science and AP Art at the same time is where mixing logic with imagination started for me. At NYUAD I carried that into Interactive Media and Computer Science, building a 2D platformer in Unity, physical computing projects with Arduino, and more recently a maglev train and custom PCBs in Machine Lab.</p>
-      <p>I have served as both President and External Vice President of the National Society of Black Engineers, where I pitched ideas, planned events and worked on making the group more inclusive. Debating global education at THIMUN and taking on coding challenges with InvestIN also taught me to think fast and work well with others.</p>
-      <p>Outside of technical work I write poetry that looks at culture and identity, and I am working on a book built around personal stories. I also script and edit film, and I like game design because it lets me build a world as well as the systems that run it.</p>
-      <p>What I care about most is solving problems in a human-centered way, where design and function work together instead of one being given up for the other.</p>
+    <!-- Two columns: photo and quick facts on the left, writing on the right -->
+    <section class="section about-grid">
+      <aside class="about-side">
+        <div class="image-slot portrait">Photo will be added later</div>
+        <ul class="hero-facts">
+          <li><span>From</span>South Africa</li>
+          <li><span>Grew up in</span>Abu Dhabi</li>
+          <li><span>Studying</span>Interactive Media, NYU Abu Dhabi</li>
+        </ul>
+      </aside>
+
+      <div class="body-text">
+        <p>I'm David Ziklag Foster, a South African who grew up in Abu Dhabi, and I'm studying Interactive Media at NYU Abu Dhabi. I've always wanted to know how things work and how to make them better, which is why most of my projects have a technical side and a creative side to them.</p>
+        <p>On the technical side I've built a maglev train controlled with an electromagnet and Arduino, designed my own PCBs, and modelled and 3D printed the parts that go around them. I've also made games in Unity with C# and interactive pages for the web. My capstone, Meaning Atlas, looks at how culturally specific expressions change when they move between languages and what people feel is lost or gained in that process.</p>
+        <p>On the creative side I write poetry about culture and identity, and I'm working on a book of personal stories. I also write scripts and edit film. Game design is where a lot of this comes together for me because I get to build the world as well as the systems that make it work.</p>
+        <p>I've been both President and External Vice President of the National Society of Black Engineers, where I planned events, pitched ideas and worked on making the group more welcoming for everyone.</p>
+        <p>Outside of projects I'm usually at the gym, reading about philosophy and global affairs, or catching up on manga. In my own work what I care about most is that the design and the function both hold up, and that it's made with people in mind.</p>
+      </div>
     </section>
 
     <!-- Skills, grouped so they are easy to scan -->
     <section class="section">
       <h2>Skills</h2>
-      <div class="detail-row"><span class="label">Code</span><span>HTML, CSS, JavaScript, Python, C#, C++</span></div>
-      <div class="detail-row"><span class="label">Making</span><span>Arduino, PCB design, Fusion 360 / 3D CAD, 3D printing</span></div>
-      <div class="detail-row"><span class="label">Media</span><span>Unity, Adobe Premiere Pro, video editing, scriptwriting</span></div>
-      <div class="detail-row"><span class="label">Writing</span><span>Poetry, storytelling</span></div>
-      <div class="detail-row"><span class="label">People</span><span>Leadership, team collaboration</span></div>
-      <div class="actions"><a href="Media/David_CV.pdf" download class="btn">Download CV</a></div>
+      <div class="skills">
+        <div class="skill-group"><h3>Code</h3><p><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>C#</span><span>C++</span></p></div>
+        <div class="skill-group"><h3>Making</h3><p><span>Arduino</span><span>PCB design</span><span>Fusion 360</span><span>3D printing</span></p></div>
+        <div class="skill-group"><h3>Media</h3><p><span>Unity</span><span>Premiere Pro</span><span>Video editing</span><span>Scriptwriting</span></p></div>
+        <div class="skill-group"><h3>Writing and people</h3><p><span>Poetry</span><span>Leadership</span><span>Teamwork</span></p></div>
+      </div>
+      <div class="actions"><a href="Media/David_CV.pdf" download class="btn btn-gold">Download CV</a></div>
     </section>
   </main>
-  <!-- Footer with small tree mark -->
+  <!-- Footer: closing line and small tree mark -->
   <footer class="site-footer">
-    <img class="brand-mark small" src="assets/mark.jpg" alt="">
-    <p>DZF · <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a></p>
+    <div class="footer-inner">
+      <p class="footer-big">Have something in mind? <a href="contact.html">Get in touch</a></p>
+      <div class="footer-row">
+        <img class="brand-mark small" src="assets/mark.jpg" alt="">
+        <span>DZF</span>
+        <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a>
+        <a href="https://www.instagram.com/david_z_foster/" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://intro.nyuadim.com/author/dzf3361/" target="_blank" rel="noreferrer">NYUADIM</a>
+      </div>
+    </div>
   </footer>
   <!-- JavaScript for interactivity -->
   <script src="script.js"></script>
