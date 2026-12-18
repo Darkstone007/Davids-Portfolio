@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<!-- Project page: Digital Comic (Dilemma). My writing goes where it says WRITE HERE -->
+<html lang="en">
+<head>
+  <!-- Meta tags for SEO and responsiveness -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An interactive comic where the reader makes choices and the story changes because of them.">
+  <meta name="author" content="David Ziklag Foster">
+  <title>Digital Comic (Dilemma) | David Ziklag Foster</title>
+  <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+  <!-- Poppins from Google Fonts for menus and headings. Times New Roman and Arial are already on most computers -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- All my colors and layout are in main.css -->
+  <link rel="stylesheet" href="../../main.css">
+</head>
+<body>
+  <!-- Dark is the normal mode. This checks if light was picked last time, it is up here so the page doesn't flash dark first -->
+  <script>if (localStorage.getItem('theme') === 'light') document.body.classList.add('light-mode');</script>
+
+  <!-- Header: tree logo on the left, menu on the right (same on every page, so change it on all of them) -->
+  <header class="site-header">
+    <a class="brand" href="../../index.html">
+      <img src="../../assets/mark.jpg" alt="DZF tree logo">
+      <span>David Ziklag Foster</span>
+    </a>
+    <nav class="nav">
+      <a href="../../index.html">Home</a>
+      <a href="../../projects.html" aria-current="page">Projects</a>
+      <a href="../../capstone.html">Capstone</a>
+      <a href="../../media.html">Media</a>
+      <a href="../../about.html">About</a>
+      <a href="../../contact.html">Contact</a>
+      <!-- Dark/light mode button, the code for it is at the top of script.js -->
+      <button id="theme-toggle">Light mode</button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <!-- Title and the one line summary -->
+    <section class="page-head">
+      <a class="back" href="../../projects.html">All projects</a>
+      <h1>Digital Comic (Dilemma)</h1>
+      <p class="lede">An interactive comic where the reader makes choices and the story changes because of them.</p>
+    </section>
+
+    <!-- Main image. To add it: put the photo in the images folder next to this file and swap the line below for
+         <img class="cover" src="images/cover.jpg" alt="what the photo shows"> -->
+    <div class="image-slot wide">Main image will be added later</div>
+
+    <div class="project-layout">
+      <!-- Left side: quick facts so people can scan it -->
+      <aside>
+        <ul class="facts">
+          <li><span>Stage</span>Completed</li>
+          <li><span>Type</span>Group project</li>
+          <li><span>When</span>Will add later</li>
+          <li><span>Worked with</span>Liz (team leader), Richmond and Ian</li>
+          <li><span>Made with</span>HTML, CSS, JavaScript, Tailwind CSS</li>
+        </ul>
+        <!-- Links out to the actual project. This is optional, people can just read this page instead -->
+        <div class="actions">
+          <a class="btn btn-main" href="https://iam-agyenim.github.io/Comic/" target="_blank" rel="noreferrer">Read the comic</a>
+          <a class="btn" href="https://github.com/iam-agyenim/Comic" target="_blank" rel="noreferrer">See the code</a>
+        </div>
+      </aside>
+
+      <!-- Right side: the actual reading -->
+      <div class="project-text">
+        <section>
+          <h2>What it is</h2>
+          <p>You move through the panels with arrows and at certain points you have to pick an option, which decides what happens next. Some choices have a timer, and there is music and sound as well. You can restart it and choose differently to get another ending.</p>
+        </section>
+
+        <!-- WRITE HERE: why I made it, what class or idea it came from -->
+        <section>
+          <h2>Context</h2>
+          <p class="write-spot">My writing on the context will be added later</p>
+        </section>
+
+        <!-- WRITE HERE: how I was thinking, what I changed and why, what didn't work -->
+        <section>
+          <h2>My thinking</h2>
+          <p class="write-spot">My thought process will be added later</p>
+        </section>
+
+        <section>
+          <h2>Skills I used</h2>
+          <ul class="skills">
+            <li>Storytelling</li>
+            <li>Teamwork</li>
+            <li>HTML, CSS and JavaScript</li>
+          </ul>
+        </section>
+
+        <!-- Photos: swap an empty spot for <img src="images/photo-1.jpg" alt="what the photo shows"> -->
+        <section>
+          <h2>Photos</h2>
+          <div class="photo-row">
+            <div class="image-slot">Photo will be added later</div>
+            <div class="image-slot">Photo will be added later</div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Video</h2>
+          <!-- To add a video: delete the empty spot, take these arrows away and change VIDEO_ID (the part after v= in the YouTube link)
+          <figure class="video">
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Video title" loading="lazy" allowfullscreen></iframe>
+            <figcaption>Video title</figcaption>
+          </figure>
+          -->
+          <div class="image-slot wide">Video will be added later</div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Goes to the next project, same order as the list in script.js -->
+    <a class="next" href="../poetry-from-the-soul/index.html"><span>Next project</span>Poetry from the Soul</a>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="site-footer">
+    <span>David Ziklag Foster</span>
+    <a href="../../contact.html">Contact</a>
+    <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a>
+    <a href="https://www.instagram.com/david_z_foster/" target="_blank" rel="noreferrer">Instagram</a>
+    <a href="https://github.com/Darkstone007" target="_blank" rel="noreferrer">GitHub</a>
+  </footer>
+  <!-- JavaScript for the toggle, project cards and media -->
+  <script src="../../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!-- Project page: Maglev Train. My writing goes where it says WRITE HERE -->
+<html lang="en">
+<head>
+  <!-- Meta tags for SEO and responsiveness -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Started as a small maglev train for Machine Lab and became an electromagnet that an Arduino switches on and off.">
+  <meta name="author" content="David Ziklag Foster">
+  <title>Maglev Train | David Ziklag Foster</title>
+  <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+  <!-- Poppins from Google Fonts for menus and headings. Times New Roman and Arial are already on most computers -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- All my colors and layout are in main.css -->
+  <link rel="stylesheet" href="../../main.css">
+</head>
+<body>
+  <!-- Dark is the normal mode. This checks if light was picked last time, it is up here so the page doesn't flash dark first -->
+  <script>if (localStorage.getItem('theme') === 'light') document.body.classList.add('light-mode');</script>
+
+  <!-- Header: tree logo on the left, menu on the right (same on every page, so change it on all of them) -->
+  <header class="site-header">
+    <a class="brand" href="../../index.html">
+      <img src="../../assets/mark.jpg" alt="DZF tree logo">
+      <span>David Ziklag Foster</span>
+    </a>
+    <nav class="nav">
+      <a href="../../index.html">Home</a>
+      <a href="../../projects.html" aria-current="page">Projects</a>
+      <a href="../../capstone.html">Capstone</a>
+      <a href="../../media.html">Media</a>
+      <a href="../../about.html">About</a>
+      <a href="../../contact.html">Contact</a>
+      <!-- Dark/light mode button, the code for it is at the top of script.js -->
+      <button id="theme-toggle">Light mode</button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <!-- Title and the one line summary -->
+    <section class="page-head">
+      <a class="back" href="../../projects.html">All projects</a>
+      <h1>Maglev Train</h1>
+      <p class="lede">Started as a small maglev train for Machine Lab and became an electromagnet that an Arduino switches on and off.</p>
+    </section>
+
+    <!-- Main image. To add it: put the photo in the images folder next to this file and swap the line below for
+         <img class="cover" src="images/cover.jpg" alt="what the photo shows"> -->
+    <div class="image-slot wide">Main image will be added later</div>
+
+    <div class="project-layout">
+      <!-- Left side: quick facts so people can scan it -->
+      <aside>
+        <ul class="facts">
+          <li><span>Stage</span>Prototype</li>
+          <li><span>Type</span>Machine Lab final project</li>
+          <li><span>When</span>March to May 2026</li>
+          <li><span>Worked with</span>On my own</li>
+          <li><span>Made with</span>Arduino Uno, MOSFET, copper wire, 12V battery</li>
+        </ul>
+        <!-- Links out to the actual project. This is optional, people can just read this page instead -->
+        <div class="actions">
+          <a class="btn btn-main" href="https://github.com/Darkstone007/MachineLab#may-5" target="_blank" rel="noreferrer">Read the full build log</a>
+        </div>
+      </aside>
+
+      <!-- Right side: the actual reading -->
+      <div class="project-text">
+        <section>
+          <h2>What it is</h2>
+          <p>A full moving train was too much for the time, budget and tools I had at home in Cape Town, so I simplified it and focused on the electromagnet. It turns on for 200 milliseconds to pull in small metal objects and then turns off for 4 seconds to let them go.</p>
+          <p>I wound the coils myself around an iron nail and tested them with different wire thicknesses and voltages. I also moved from an H-bridge to a MOSFET with a flyback diode, and built a wooden enclosure to hold everything.</p>
+        </section>
+
+        <!-- WRITE HERE: why I made it, what class or idea it came from -->
+        <section>
+          <h2>Context</h2>
+          <p class="write-spot">My writing on the context will be added later</p>
+        </section>
+
+        <!-- WRITE HERE: how I was thinking, what I changed and why, what didn't work -->
+        <section>
+          <h2>My thinking</h2>
+          <p class="write-spot">My thought process will be added later</p>
+        </section>
+
+        <section>
+          <h2>Skills I used</h2>
+          <ul class="skills">
+            <li>Arduino</li>
+            <li>Circuit building</li>
+            <li>Soldering</li>
+            <li>Testing and troubleshooting</li>
+            <li>Working with limits</li>
+          </ul>
+        </section>
+
+        <!-- Photos: swap an empty spot for <img src="images/photo-1.jpg" alt="what the photo shows"> -->
+        <section>
+          <h2>Photos</h2>
+          <div class="photo-row">
+            <div class="image-slot">Photo will be added later</div>
+            <div class="image-slot">Photo will be added later</div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Video</h2>
+          <figure class="video">
+            <iframe src="https://www.youtube.com/embed/yw2Rd62e0Cs" title="Earlier motor test with the L298 from the same class" loading="lazy" allowfullscreen></iframe>
+            <figcaption>Earlier motor test with the L298 from the same class</figcaption>
+          </figure>
+        </section>
+      </div>
+    </div>
+
+    <!-- Goes to the next project, same order as the list in script.js -->
+    <a class="next" href="../pcb-3d-printing/index.html"><span>Next project</span>PCB Making, 3D Modelling and Printing</a>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="site-footer">
+    <span>David Ziklag Foster</span>
+    <a href="../../contact.html">Contact</a>
+    <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a>
+    <a href="https://www.instagram.com/david_z_foster/" target="_blank" rel="noreferrer">Instagram</a>
+    <a href="https://github.com/Darkstone007" target="_blank" rel="noreferrer">GitHub</a>
+  </footer>
+  <!-- JavaScript for the toggle, project cards and media -->
+  <script src="../../script.js"></script>
+</body>
+</html>

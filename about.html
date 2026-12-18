@@ -1,5 +1,5 @@
-<!-- About page detailing David Ziklag Foster's background and skills -->
 <!DOCTYPE html>
+<!-- About me page, my own photos are here and not on the media page -->
 <html lang="en">
 <head>
   <!-- Meta tags for SEO and responsiveness -->
@@ -7,27 +7,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="About David Ziklag Foster, Interactive Media student at NYU Abu Dhabi.">
   <meta name="author" content="David Ziklag Foster">
-  <meta name="theme-color" content="#1C1847">
   <title>About | David Ziklag Foster</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <!-- Google Fonts: Instrument Serif (big titles), Poppins (headings and UI), Source Serif 4 (reading text) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-  <!-- Main styles for portfolio pages -->
+  <!-- Poppins from Google Fonts for menus and headings. Times New Roman and Arial are already on most computers -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- All my colors and layout are in main.css -->
   <link rel="stylesheet" href="main.css">
 </head>
 <body>
-  <!-- Tree mark top-left, same placement as the journal -->
+  <!-- Dark is the normal mode. This checks if light was picked last time, it is up here so the page doesn't flash dark first -->
+  <script>if (localStorage.getItem('theme') === 'light') document.body.classList.add('light-mode');</script>
+
+  <!-- Header: tree logo on the left, menu on the right (same on every page, so change it on all of them) -->
   <header class="site-header">
     <a class="brand" href="index.html">
-      <img class="brand-mark" src="assets/mark.jpg" alt="DZF tree mark">
-      <span class="brand-text">
-        <span class="brand-name">David Ziklag Foster</span>
-        <span class="brand-role">Interactive Media · NYU Abu Dhabi</span>
-      </span>
+      <img src="assets/mark.jpg" alt="DZF tree logo">
+      <span>David Ziklag Foster</span>
     </a>
-    <!-- Main navigation -->
     <nav class="nav">
       <a href="index.html">Home</a>
       <a href="projects.html">Projects</a>
@@ -35,64 +31,67 @@
       <a href="media.html">Media</a>
       <a href="about.html" aria-current="page">About</a>
       <a href="contact.html">Contact</a>
-      <!-- Dark/light mode toggle button -->
-      <button id="theme-toggle" aria-label="Toggle dark mode">Dark</button>
+      <!-- Dark/light mode button, the code for it is at the top of script.js -->
+      <button id="theme-toggle">Light mode</button>
     </nav>
   </header>
-  <!-- Main content area -->
+
   <main class="wrap">
-    <!-- About introduction -->
-    <section class="section page-head">
-      <p class="eyebrow">About</p>
-      <h1 class="display">About <em>me</em></h1>
+    <section class="page-head">
+      <h1>About me</h1>
     </section>
 
-    <!-- Two columns: photo and quick facts on the left, writing on the right -->
-    <section class="section about-grid">
-      <aside class="about-side">
+    <!-- Photo and quick facts on the left, writing on the right -->
+    <div class="project-layout about">
+      <aside>
         <div class="image-slot portrait">Photo will be added later</div>
-        <ul class="hero-facts">
+        <ul class="facts">
           <li><span>From</span>South Africa</li>
           <li><span>Grew up in</span>Abu Dhabi</li>
           <li><span>Studying</span>Interactive Media, NYU Abu Dhabi</li>
         </ul>
       </aside>
-
-      <div class="body-text">
-        <p>I'm David Ziklag Foster, a South African who grew up in Abu Dhabi, and I'm studying Interactive Media at NYU Abu Dhabi. I've always wanted to know how things work and how to make them better, which is why most of my projects have a technical side and a creative side to them.</p>
-        <p>On the technical side I've built a maglev train controlled with an electromagnet and Arduino, designed my own PCBs, and modelled and 3D printed the parts that go around them. I've also made games in Unity with C# and interactive pages for the web. My capstone, Meaning Atlas, looks at how culturally specific expressions change when they move between languages and what people feel is lost or gained in that process.</p>
-        <p>On the creative side I write poetry about culture and identity, and I'm working on a book of personal stories. I also write scripts and edit film. Game design is where a lot of this comes together for me because I get to build the world as well as the systems that make it work.</p>
-        <p>I've been both President and External Vice President of the National Society of Black Engineers, where I planned events, pitched ideas and worked on making the group more welcoming for everyone.</p>
-        <p>Outside of projects I'm usually at the gym, reading about philosophy and global affairs, or catching up on manga. In my own work what I care about most is that the design and the function both hold up, and that it's made with people in mind.</p>
-      </div>
-    </section>
-
-    <!-- Skills, grouped so they are easy to scan -->
-    <section class="section">
-      <h2>Skills</h2>
-      <div class="skills">
-        <div class="skill-group"><h3>Code</h3><p><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>C#</span><span>C++</span></p></div>
-        <div class="skill-group"><h3>Making</h3><p><span>Arduino</span><span>PCB design</span><span>Fusion 360</span><span>3D printing</span></p></div>
-        <div class="skill-group"><h3>Media</h3><p><span>Unity</span><span>Premiere Pro</span><span>Video editing</span><span>Scriptwriting</span></p></div>
-        <div class="skill-group"><h3>Writing and people</h3><p><span>Poetry</span><span>Leadership</span><span>Teamwork</span></p></div>
-      </div>
-      <div class="actions"><a href="Media/David_CV.pdf" download class="btn btn-gold">Download CV</a></div>
-    </section>
-  </main>
-  <!-- Footer: closing line and small tree mark -->
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p class="footer-big">Have something in mind? <a href="contact.html">Get in touch</a></p>
-      <div class="footer-row">
-        <img class="brand-mark small" src="assets/mark.jpg" alt="">
-        <span>DZF</span>
-        <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a>
-        <a href="https://www.instagram.com/david_z_foster/" target="_blank" rel="noreferrer">Instagram</a>
-        <a href="https://intro.nyuadim.com/author/dzf3361/" target="_blank" rel="noreferrer">NYUADIM</a>
+      <div class="project-text">
+        <section>
+          <p>I'm David Ziklag Foster, a South African who grew up in Abu Dhabi, and I'm studying Interactive Media at NYU Abu Dhabi. I've always wanted to know how things work and how to make them better, which is why most of my projects have a technical side and a creative side to them.</p>
+          <p>On the technical side I've built an electromagnet controlled with an Arduino, which started as a maglev train, and I've designed my own PCBs and 3D printed the parts that go around them. I've also made games and interactive pages for the web. My capstone, Meaning Atlas, looks at how culturally specific expressions change when they move between languages and what people feel is lost or gained in that process.</p>
+          <p>On the creative side I write poetry about culture and identity, and I'm working on a book of personal stories. I also write scripts and edit film. Game design is where a lot of this comes together for me because I get to build the world as well as the systems that make it work.</p>
+          <p>I've been both President and External Vice President of the National Society of Black Engineers, where I planned events, pitched ideas and worked on making the group more welcoming for everyone.</p>
+          <p>Outside of projects I'm usually at the gym, reading about philosophy and global affairs, or catching up on manga. In my own work what I care about most is that the design and the function both hold up, and that it's made with people in mind.</p>
+        </section>
+        <section>
+          <h2>Skills</h2>
+          <ul class="facts">
+            <li><span>Code</span>HTML, CSS, JavaScript, Python, C++</li>
+            <li><span>Making</span>Arduino, PCB design, Fusion 360, 3D printing</li>
+            <li><span>Media</span>Premiere Pro, video editing, scriptwriting</li>
+            <li><span>Writing and people</span>Poetry, leadership, teamwork</li>
+          </ul>
+          <div class="actions"><a class="btn btn-main" href="Media/David_CV.pdf" download>Download CV</a></div>
+        </section>
       </div>
     </div>
+
+    <!-- My own photos. Swap an empty spot for <img src="Media/india.jpg" alt="India trip"> -->
+    <section class="section">
+      <h2>Outside of work</h2>
+      <div class="photo-row three">
+        <figure><div class="image-slot">Photo will be added later</div><figcaption>India trip</figcaption></figure>
+        <figure><div class="image-slot">Photo will be added later</div><figcaption>Park with friends</figcaption></figure>
+        <figure><div class="image-slot">Photo will be added later</div><figcaption>Podcast</figcaption></figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="site-footer">
+    <span>David Ziklag Foster</span>
+    <a href="contact.html">Contact</a>
+    <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a>
+    <a href="https://www.instagram.com/david_z_foster/" target="_blank" rel="noreferrer">Instagram</a>
+    <a href="https://github.com/Darkstone007" target="_blank" rel="noreferrer">GitHub</a>
   </footer>
-  <!-- JavaScript for interactivity -->
+  <!-- JavaScript for the toggle, project cards and media -->
   <script src="script.js"></script>
 </body>
 </html>

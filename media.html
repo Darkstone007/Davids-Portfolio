@@ -1,33 +1,29 @@
-<!-- Media page showcasing David Ziklag Foster's photos and videos -->
 <!DOCTYPE html>
+<!-- Media page, only pictures and videos from the projects. The reading is on the project pages -->
 <html lang="en">
 <head>
   <!-- Meta tags for SEO and responsiveness -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Photos and videos by David Ziklag Foster.">
+  <meta name="description" content="Photos and videos from David Ziklag Foster's projects.">
   <meta name="author" content="David Ziklag Foster">
-  <meta name="theme-color" content="#1C1847">
   <title>Media | David Ziklag Foster</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <!-- Google Fonts: Instrument Serif (big titles), Poppins (headings and UI), Source Serif 4 (reading text) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-  <!-- Main styles for portfolio pages -->
+  <!-- Poppins from Google Fonts for menus and headings. Times New Roman and Arial are already on most computers -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- All my colors and layout are in main.css -->
   <link rel="stylesheet" href="main.css">
 </head>
 <body>
-  <!-- Tree mark top-left, same placement as the journal -->
+  <!-- Dark is the normal mode. This checks if light was picked last time, it is up here so the page doesn't flash dark first -->
+  <script>if (localStorage.getItem('theme') === 'light') document.body.classList.add('light-mode');</script>
+
+  <!-- Header: tree logo on the left, menu on the right (same on every page, so change it on all of them) -->
   <header class="site-header">
     <a class="brand" href="index.html">
-      <img class="brand-mark" src="assets/mark.jpg" alt="DZF tree mark">
-      <span class="brand-text">
-        <span class="brand-name">David Ziklag Foster</span>
-        <span class="brand-role">Interactive Media · NYU Abu Dhabi</span>
-      </span>
+      <img src="assets/mark.jpg" alt="DZF tree logo">
+      <span>David Ziklag Foster</span>
     </a>
-    <!-- Main navigation -->
     <nav class="nav">
       <a href="index.html">Home</a>
       <a href="projects.html">Projects</a>
@@ -35,41 +31,37 @@
       <a href="media.html" aria-current="page">Media</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
-      <!-- Dark/light mode toggle button -->
-      <button id="theme-toggle" aria-label="Toggle dark mode">Dark</button>
+      <!-- Dark/light mode button, the code for it is at the top of script.js -->
+      <button id="theme-toggle">Light mode</button>
     </nav>
   </header>
-  <!-- Main content area -->
+
   <main class="wrap">
-    <!-- Media section -->
-    <section class="section page-head">
-      <p class="eyebrow">Photos and videos</p>
-      <h1 class="display">Media</h1>
+    <section class="page-head">
+      <h1>Media</h1>
+      <p class="lede">Only pictures and videos here. Click on a photo to go to the project it came from.</p>
     </section>
+    <!-- Videos (made by script.js, the list is called videos) -->
     <section class="section">
-      <!-- Photos section -->
-      <h2>Photos</h2>
-      <div id="photo-gallery" class="media-grid"></div>
-      <!-- Videos section -->
       <h2>Videos</h2>
-      <div id="video-gallery" class="media-grid"></div>
+      <div id="video-gallery" class="video-grid"></div>
+    </section>
+    <!-- Project photos (made by script.js, the list is called photos) -->
+    <section class="section">
+      <h2>Photos from projects</h2>
+      <div id="photo-gallery" class="photo-wall"></div>
     </section>
   </main>
-  <!-- Go to JavaScript to edit links! -->
-  <!-- Footer: closing line and small tree mark -->
+
+  <!-- Footer (same on every page) -->
   <footer class="site-footer">
-    <div class="footer-inner">
-      <p class="footer-big">Have something in mind? <a href="contact.html">Get in touch</a></p>
-      <div class="footer-row">
-        <img class="brand-mark small" src="assets/mark.jpg" alt="">
-        <span>DZF</span>
-        <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a>
-        <a href="https://www.instagram.com/david_z_foster/" target="_blank" rel="noreferrer">Instagram</a>
-        <a href="https://intro.nyuadim.com/author/dzf3361/" target="_blank" rel="noreferrer">NYUADIM</a>
-      </div>
-    </div>
+    <span>David Ziklag Foster</span>
+    <a href="contact.html">Contact</a>
+    <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a>
+    <a href="https://www.instagram.com/david_z_foster/" target="_blank" rel="noreferrer">Instagram</a>
+    <a href="https://github.com/Darkstone007" target="_blank" rel="noreferrer">GitHub</a>
   </footer>
-  <!-- JavaScript for interactivity -->
+  <!-- JavaScript for the toggle, project cards and media -->
   <script src="script.js"></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
-<!-- Home page for David Ziklag Foster's portfolio -->
 <!DOCTYPE html>
+<!-- Home page for my portfolio -->
 <html lang="en">
 <head>
   <!-- Meta tags for SEO and responsiveness -->
@@ -7,27 +7,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="David Ziklag Foster's portfolio of interactive media, technical and creative projects.">
   <meta name="author" content="David Ziklag Foster">
-  <meta name="theme-color" content="#1C1847">
   <title>David Ziklag Foster | Portfolio</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <!-- Google Fonts: Instrument Serif (big titles), Poppins (headings and UI), Source Serif 4 (reading text) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-  <!-- Main styles for portfolio pages -->
+  <!-- Poppins from Google Fonts for menus and headings. Times New Roman and Arial are already on most computers -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- All my colors and layout are in main.css -->
   <link rel="stylesheet" href="main.css">
 </head>
 <body>
-  <!-- Tree mark top-left, same placement as the journal -->
+  <!-- Dark is the normal mode. This checks if light was picked last time, it is up here so the page doesn't flash dark first -->
+  <script>if (localStorage.getItem('theme') === 'light') document.body.classList.add('light-mode');</script>
+
+  <!-- Header: tree logo on the left, menu on the right (same on every page, so change it on all of them) -->
   <header class="site-header">
     <a class="brand" href="index.html">
-      <img class="brand-mark" src="assets/mark.jpg" alt="DZF tree mark">
-      <span class="brand-text">
-        <span class="brand-name">David Ziklag Foster</span>
-        <span class="brand-role">Interactive Media · NYU Abu Dhabi</span>
-      </span>
+      <img src="assets/mark.jpg" alt="DZF tree logo">
+      <span>David Ziklag Foster</span>
     </a>
-    <!-- Main navigation -->
     <nav class="nav">
       <a href="index.html" aria-current="page">Home</a>
       <a href="projects.html">Projects</a>
@@ -35,81 +31,61 @@
       <a href="media.html">Media</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
-      <!-- Dark/light mode toggle button -->
-      <button id="theme-toggle" aria-label="Toggle dark mode">Dark</button>
+      <!-- Dark/light mode button, the code for it is at the top of script.js -->
+      <button id="theme-toggle">Light mode</button>
     </nav>
   </header>
-  <!-- Hero: name first, since that is what people should see first -->
+
+  <!-- First thing people see: my name, then what I do, with the tree logo next to it -->
   <section class="hero">
-    <div class="hero-inner">
-      <p class="eyebrow">Interactive Media · NYU Abu Dhabi</p>
-      <h1 class="display">David Ziklag <em>Foster</em></h1>
-      <div class="hero-grid">
-        <p class="lede">I'm a creative who does design and function well. I work with code, electronics and 3D modelling as well as writing and film, and I like bringing them together to make things that actually work.</p>
-        <ul class="hero-facts">
-          <li><span>Based in</span>Abu Dhabi</li>
-          <li><span>Studying</span>Interactive Media</li>
-          <li><span>Open to</span>Technical and creative work</li>
-        </ul>
-      </div>
+    <div>
+      <h1>David Ziklag Foster</h1>
+      <p class="lede">I'm a creative who does design and function well. I work with code, electronics and 3D modelling as well as writing and film, and I like bringing them together to make things that actually work.</p>
       <div class="actions">
-        <a href="projects.html" class="btn btn-gold">Explore My Work</a>
-        <a href="Media/David_CV.pdf" class="btn" download>Download CV</a>
+        <a class="btn btn-main" href="projects.html">See my projects</a>
+        <a class="btn" href="Media/David_CV.pdf" download>Download CV</a>
       </div>
     </div>
+    <div class="hero-logo"><img src="assets/mark.jpg" alt="Tree logo in a purple ring"></div>
   </section>
 
-  <!-- Scrolling strip of the things I work with -->
-  <div class="strip" aria-hidden="true">
-    <div class="strip-track">
-      <span>Physical computing</span><span>PCB design</span><span>3D modelling</span><span>Web</span><span>Game design</span><span>Poetry</span><span>Film</span>
-      <span>Physical computing</span><span>PCB design</span><span>3D modelling</span><span>Web</span><span>Game design</span><span>Poetry</span><span>Film</span>
-    </div>
-  </div>
-
-  <!-- Main content area -->
   <main class="wrap">
-    <!-- The three words I want visitors to take away -->
-    <section class="section">
-      <h2>How I work</h2>
-      <div class="words">
-        <div class="word"><em>01</em><strong>Experimental</strong><span>I build prototypes to find out what works before I commit to it.</span></div>
-        <div class="word"><em>02</em><strong>Detailed</strong><span>I plan how things are built and I document the process.</span></div>
-        <div class="word"><em>03</em><strong>Multidisciplinary</strong><span>Tech, design and writing usually end up in the same project.</span></div>
-      </div>
-    </section>
-
-    <!-- Featured projects (populated by script.js) -->
+    <!-- Featured projects, the ones with featured: true in script.js -->
     <section class="section">
       <h2>Selected work</h2>
-      <div id="featured-projects" class="feature-list"></div>
-      <div class="actions"><a href="projects.html" class="btn">All projects</a></div>
+      <div id="featured-projects" class="feature-grid"></div>
     </section>
 
-    <!-- Social links -->
+    <!-- The three words I want people to take away -->
+    <section class="section">
+      <h2>How I work</h2>
+      <dl class="words">
+        <div><dt>Experimental</dt><dd>I build prototypes to find out what works before I commit to it.</dd></div>
+        <div><dt>Detailed</dt><dd>I plan how things are built and I document the process.</dd></div>
+        <div><dt>Multidisciplinary</dt><dd>Tech, design and writing usually end up in the same project.</dd></div>
+      </dl>
+    </section>
+
+    <!-- My other pages -->
     <section class="section">
       <h2>Find me</h2>
       <div class="link-list">
-        <a href="https://intro.nyuadim.com/author/dzf3361/" target="_blank" rel="noreferrer">NYUADIM Profile <span>intro.nyuadim.com</span></a>
         <a href="https://www.instagram.com/david_z_foster/" target="_blank" rel="noreferrer">Instagram <span>@david_z_foster</span></a>
+        <a href="https://intro.nyuadim.com/author/dzf3361/" target="_blank" rel="noreferrer">NYUAD IM profile <span>NYU login needed</span></a>
         <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal <span>Capstone notes and process</span></a>
       </div>
     </section>
   </main>
-  <!-- Footer: closing line and small tree mark -->
+
+  <!-- Footer (same on every page) -->
   <footer class="site-footer">
-    <div class="footer-inner">
-      <p class="footer-big">Have something in mind? <a href="contact.html">Get in touch</a></p>
-      <div class="footer-row">
-        <img class="brand-mark small" src="assets/mark.jpg" alt="">
-        <span>DZF</span>
-        <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a>
-        <a href="https://www.instagram.com/david_z_foster/" target="_blank" rel="noreferrer">Instagram</a>
-        <a href="https://intro.nyuadim.com/author/dzf3361/" target="_blank" rel="noreferrer">NYUADIM</a>
-      </div>
-    </div>
+    <span>David Ziklag Foster</span>
+    <a href="contact.html">Contact</a>
+    <a href="https://darkstone007.github.io/Journal/" target="_blank" rel="noreferrer">Journal</a>
+    <a href="https://www.instagram.com/david_z_foster/" target="_blank" rel="noreferrer">Instagram</a>
+    <a href="https://github.com/Darkstone007" target="_blank" rel="noreferrer">GitHub</a>
   </footer>
-  <!-- JavaScript for interactivity -->
+  <!-- JavaScript for the toggle, project cards and media -->
   <script src="script.js"></script>
 </body>
 </html>
